@@ -1,0 +1,7 @@
+git add .
+git commit -m "mensaje"
+git push
+📌 git add . → preparo
+📌 git commit -m ''→ guardo local
+📌 git push → subo a GitHub
+
